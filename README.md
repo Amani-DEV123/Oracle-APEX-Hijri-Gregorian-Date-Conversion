@@ -257,6 +257,11 @@ The project uses the following JavaScript library components:
 These libraries provide calendar initialization, date calculations, Umm al-Qura support, and the interactive date picker.
 
 ---
+## Demo
+
+![Demo 1](NameDateConversion.gif)
+
+---
 
 ## Highlights
 
